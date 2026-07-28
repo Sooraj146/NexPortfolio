@@ -27,7 +27,7 @@ export default function Footer() {
               color="#fff"
             />
             <SocialIcon
-              href="https://www.linkedin.com/in/sooraj-v-948426352/"
+              href="https://www.linkedin.com/in/sooraj-2004-profile/"
               icon={FaLinkedin}
               label="LinkedIn"
               color="#0077b5"

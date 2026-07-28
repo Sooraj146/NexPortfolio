@@ -73,9 +73,8 @@ src/
 ## 📧 Contact
 
 - **Email:** soorajvadakkumpuram@gmail.com
-*   **LinkedIn:** [linkedin.com/in/sooraj-v-948426352](https://linkedin.com/in/sooraj-v-948426352)
+*   **LinkedIn:** [linkedin.com/in/sooraj-2004-profile](https://linkedin.com/in/sooraj-2004-profile)
 *   **GitHub:** [github.com/Sooraj146](https://github.com/Sooraj146)
-*   **WhatsApp:** [+91 8547869146](https://wa.me/918547869146)
 
 ---
 Designed and Engineered by **Sooraj V**

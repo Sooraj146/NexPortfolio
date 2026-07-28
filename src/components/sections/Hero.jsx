@@ -25,8 +25,8 @@ const HeroSocialIcon = ({ href, icon: Icon, label, color = '#00f0ff' }) => (
     rel="noopener noreferrer"
     aria-label={label}
     className="flex items-center justify-center w-10 h-10 rounded-full border border-white/[0.08] bg-white/[0.03] backdrop-blur-sm text-white/60 transition-colors duration-150 hover:text-white"
-    whileHover={{ 
-      scale: 1.2, 
+    whileHover={{
+      scale: 1.2,
       y: -5,
       borderColor: color,
       boxShadow: `0 0 20px ${color}80, inset 0 0 10px ${color}40`,
@@ -61,23 +61,23 @@ export default function Hero() {
       {/* Background Enhancements */}
       <div className="absolute inset-0 cyber-grid opacity-20 pointer-events-none" />
       <div className="absolute inset-0 cyber-lines opacity-10 pointer-events-none" />
-      
+
       {/* Scanline Overlay */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden z-20 opacity-[0.03]">
         <div className="absolute inset-0 w-full h-[200%] bg-gradient-to-b from-transparent via-cyan-500 to-transparent animate-scanline" />
       </div>
-      
+
       {/* HUD Decorations */}
       <div className="absolute top-40 left-10 w-32 h-px bg-gradient-to-r from-transparent via-cyan-500/50 to-transparent hidden lg:block" />
       <div className="absolute top-40 left-10 w-px h-32 bg-gradient-to-b from-transparent via-cyan-500/50 to-transparent hidden lg:block" />
-      
+
       <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10 pointer-events-none">
-        
+
         {/* Left Content - Re-enable pointer events for buttons/links */}
         <div className="relative pointer-events-auto">
           {/* HUD Corner Deco */}
           <div className="hud-corner top-0 left-0 border-t-2 border-l-2 -translate-x-4 -translate-y-4" />
-          
+
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
@@ -85,7 +85,7 @@ export default function Hero() {
             className="space-y-8"
           >
             <div>
-              <motion.div 
+              <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2 }}
@@ -126,13 +126,13 @@ export default function Hero() {
               </div>
             </div>
 
-            <motion.p 
+            <motion.p
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.4 }}
               className="max-w-lg text-lg text-white/50 leading-relaxed font-light mt-2"
             >
-              Architecting the future of the web with cutting-edge 3D visuals, 
+              Architecting the future of the web with cutting-edge 3D visuals,
               immersive UI/UX, and high-performance digital experiences.
             </motion.p>
 
@@ -150,16 +150,16 @@ export default function Hero() {
                   Start Project
                 </MagneticButton>
               </div>
-              
+
               <div className="flex items-center gap-3 border-l border-white/10 pl-4 h-8">
                 <HeroSocialIcon href="https://github.com/Sooraj146" icon={FaGithub} label="GitHub" color="#fff" />
-                <HeroSocialIcon href="https://www.linkedin.com/in/sooraj-v-948426352/" icon={FaLinkedin} label="LinkedIn" color="#0077b5" />
+                <HeroSocialIcon href="https://www.linkedin.com/in/sooraj-2004-profile/" icon={FaLinkedin} label="LinkedIn" color="#0077b5" />
                 <HeroSocialIcon href="https://wa.me/918547869146" icon={FaWhatsapp} label="WhatsApp" color="#00f0ff" />
               </div>
             </motion.div>
 
             {/* Stats Section */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.7 }}
@@ -177,7 +177,7 @@ export default function Hero() {
 
         {/* Right Space - Vertical Arc Speedometer HUD - Moved to far right */}
         <div className="absolute right-4 top-1/2 -translate-y-1/2 hidden lg:flex flex-col items-center pointer-events-none z-30">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 1, duration: 0.8 }}
@@ -187,19 +187,19 @@ export default function Hero() {
             <div className="relative">
               <svg width="60" height="240" viewBox="0 0 60 120">
                 {/* Background Arc - Shaped like ) */}
-                <path 
-                  d="M 10 10 A 60 60 0 0 1 10 110" 
-                  fill="none" 
-                  stroke="rgba(255,255,255,0.05)" 
-                  strokeWidth="4" 
+                <path
+                  d="M 10 10 A 60 60 0 0 1 10 110"
+                  fill="none"
+                  stroke="rgba(255,255,255,0.05)"
+                  strokeWidth="4"
                   strokeLinecap="round"
                 />
                 {/* Colored Progress Arc - Corrected to follow ) direction */}
-                <motion.path 
-                  d="M 10 110 A 60 60 0 0 0 10 10" 
-                  fill="none" 
-                  stroke="url(#verticalSpeedGradient)" 
-                  strokeWidth="5" 
+                <motion.path
+                  d="M 10 110 A 60 60 0 0 0 10 10"
+                  fill="none"
+                  stroke="url(#verticalSpeedGradient)"
+                  strokeWidth="5"
                   strokeLinecap="round"
                   strokeDasharray="160"
                   animate={{ strokeDashoffset: 160 * (1 - speedPercentage) }}
@@ -225,7 +225,7 @@ export default function Hero() {
 
             {/* Speed Increase - Top Endpoint */}
             <div className="absolute top-0 left-0">
-              <motion.button 
+              <motion.button
                 whileHover={{ scale: 1.2, color: '#4ade80' }}
                 whileTap={{ scale: 0.9 }}
                 onClick={increaseSpeed}
@@ -239,7 +239,7 @@ export default function Hero() {
 
             {/* Speed Decrease - Bottom Endpoint */}
             <div className="absolute bottom-0 left-0">
-              <motion.button 
+              <motion.button
                 whileHover={{ scale: 1.2, color: '#f87171' }}
                 whileTap={{ scale: 0.9 }}
                 onClick={decreaseSpeed}
